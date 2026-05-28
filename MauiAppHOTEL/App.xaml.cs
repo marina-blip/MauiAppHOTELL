@@ -1,4 +1,6 @@
-﻿namespace MauiAppHotel
+﻿using MauiAppHOTEL.Views;
+
+namespace MauiAppHOTEL
 {
     public partial class App : Application
     {
@@ -6,7 +8,7 @@
         {
             InitializeComponent();
 
-            MainPage = new NavigationPage(new Views.ContratacaoHospedagem());
+            MainPage = new NavigationPage(new ContratacaoHospedagem());
         }
 
         protected override Window CreateWindow(IActivationState? activationState)
